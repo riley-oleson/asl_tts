@@ -1,0 +1,10 @@
+# Virtual environment
+.venv/
+
+# Claude Code
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+
+#JetBrains file
+.idea/
