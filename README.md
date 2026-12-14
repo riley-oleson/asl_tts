@@ -5,3 +5,6 @@
 Technologies used:
 - mediapipe
 - OpenCV
+
+
+hand_landmarker.task is the MediaPipe Hand Landmarker model by Google, unmodified, licensed under Apache 2.0 (see hand_landmarker.LICENSE.md).
