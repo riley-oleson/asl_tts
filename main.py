@@ -20,7 +20,7 @@ def draw_hands(img, result):
 def main():
     cap = cv2.VideoCapture(0)
     if not cap.isOpened():
-        raise SystemExit("Could not open the webcam. Is another app using it?")
+        raise SystemExit("Could not open the webcam")
 
     try:
         while True:
@@ -33,6 +33,7 @@ def main():
             image = mp.Image(image_format=mp.ImageFormat.SRGB, data=imgRGB)
             ht.hands.detect_async(image, int(time.monotonic() * 1000))
 
+            # Draws hand overlay
             if ht.latest_result:
                 draw_hands(frame, ht.latest_result)
 

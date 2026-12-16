@@ -8,3 +8,7 @@ CLAUDE.local.md
 
 #JetBrains file
 .idea/
+
+
+# training videos
+data/
